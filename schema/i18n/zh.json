@@ -1,0 +1,6 @@
+{
+  "plugin.nexdns-dns.name": "NexDNS",
+  "plugin.nexdns-dns.description": "通过 NexDNS 完成 ACME DNS-01 验证。",
+  "plugin.nexdns-dns.access.apiToken": "API 令牌",
+  "plugin.nexdns-dns.config.httpTimeout": "HTTP 超时"
+}

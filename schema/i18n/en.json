@@ -1,0 +1,6 @@
+{
+  "plugin.nexdns-dns.name": "NexDNS",
+  "plugin.nexdns-dns.description": "ACME DNS-01 via NexDNS.",
+  "plugin.nexdns-dns.access.apiToken": "API token",
+  "plugin.nexdns-dns.config.httpTimeout": "API request timeout in seconds"
+}

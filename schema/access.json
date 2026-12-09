@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nexdns-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.nexdns-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
